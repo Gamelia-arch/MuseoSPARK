@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPARK - Manual de Branding</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --spark-electric: #00F0FF;
+            --spark-voltage: #FF00F5;
+            --spark-energy: #FFE500;
+            --spark-deep: #0A0E27;
+            --spark-night: #1A1F3A;
+            --spark-glow: #3D4663;
+            --spark-white: #FFFFFF;
+            --spark-silver: #E8EAED;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--spark-deep);
+            color: var(--spark-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .grain {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            opacity: 0.03;
+            z-index: 1000;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        header {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--spark-deep) 0%, var(--spark-night) 100%);
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            opacity: 0.15;
+        }
+
+        .electric-circle {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        .circle-1 {
+            width: 600px;
+            height: 600px;
+            background: var(--spark-electric);
+            top: -200px;
+            right: -200px;
+            animation-delay: 0s;
+        }
+
+        .circle-2 {
+            width: 400px;
+            height: 400px;
+            background: var(--spark-voltage);
+            bottom: -100px;
+            left: -100px;
+            animation-delay: 2s;
+        }
+
+        .circle-3 {
+            width: 300px;
+            height: 300px;
+            background: var(--spark-energy);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation-delay: 1s;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.15; }
+            50% { transform: scale(1.2); opacity: 0.25; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+        }
+
+        .logo-main {
+            font-family: 'Space Mono', monospace;
+            font-size: 180px;
+            font-weight: 700;
+            letter-spacing: 20px;
+            background: linear-gradient(135deg, var(--spark-electric) 0%, var(--spark-voltage) 50%, var(--spark-energy) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 30px;
+            animation: fadeInDown 1s ease-out;
+            text-shadow: 0 0 80px rgba(0, 240, 255, 0.4);
+        }
+
+        .tagline {
+            font-size: 42px;
+            font-weight: 300;
+            letter-spacing: 8px;
+            color: var(--spark-silver);
+            animation: fadeInUp 1s ease-out 0.3s backwards;
+            margin-bottom: 60px;
+        }
+
+        .slogan {
+            font-size: 28px;
+            font-weight: 600;
+            color: var(--spark-electric);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            animation: fadeInUp 1s ease-out 0.6s backwards;
+            padding: 20px 40px;
+            border: 2px solid var(--spark-electric);
+            display: inline-block;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .slogan::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(0, 240, 255, 0.2), transparent);
+            animation: shimmer 3s infinite;
+        }
+
+        @keyframes shimmer {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        section {
+            padding: 120px 0;
+            position: relative;
+        }
+
+        h2 {
+            font-size: 64px;
+            font-weight: 800;
+            margin-bottom: 60px;
+            background: linear-gradient(135deg, var(--spark-white) 0%, var(--spark-silver) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+        }
+
+        h3 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            color: var(--spark-electric);
+            letter-spacing: 1px;
+        }
+
+        .brand-essence {
+            background: linear-gradient(135deg, var(--spark-night) 0%, var(--spark-deep) 100%);
+        }
+
+        .essence-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .essence-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--spark-glow);
+            padding: 50px 40px;
+            border-radius: 20px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .essence-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--spark-electric), var(--spark-voltage), var(--spark-energy));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .essence-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .essence-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--spark-electric);
+            box-shadow: 0 20px 60px rgba(0, 240, 255, 0.2);
+        }
+
+        .essence-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .color-section {
+            background: var(--spark-deep);
+        }
+
+        .color-palette {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .color-card {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease;
+        }
+
+        .color-card:hover {
+            transform: scale(1.05);
+        }
+
+        .color-swatch {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Space Mono', monospace;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .color-info {
+            background: var(--spark-night);
+            padding: 25px;
+        }
+
+        .color-name {
+            font-weight: 600;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .color-code {
+            font-family: 'Space Mono', monospace;
+            color: var(--spark-silver);
+            font-size: 14px;
+        }
+
+        .typography-section {
+            background: linear-gradient(135deg, var(--spark-night) 0%, var(--spark-deep) 100%);
+        }
+
+        .font-display {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--spark-glow);
+            padding: 60px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+        }
+
+        .font-primary {
+            font-family: 'Space Mono', monospace;
+            font-size: 72px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--spark-electric), var(--spark-voltage));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .font-secondary {
+            font-family: 'Outfit', sans-serif;
+            font-size: 48px;
+            font-weight: 300;
+            color: var(--spark-silver);
+        }
+
+        .font-weights {
+            display: flex;
+            gap: 40px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .weight-sample {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .weight-label {
+            color: var(--spark-electric);
+            font-size: 14px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .weight-text {
+            font-size: 32px;
+        }
+
+        .applications {
+            background: var(--spark-deep);
+        }
+
+        .app-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+
+        .app-card {
+            background: var(--spark-night);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .app-preview {
+            height: 250px;
+            background: linear-gradient(135deg, var(--spark-electric) 0%, var(--spark-voltage) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Space Mono', monospace;
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--spark-deep);
+            letter-spacing: 8px;
+        }
+
+        .app-info {
+            padding: 30px;
+        }
+
+        .voice-section {
+            background: linear-gradient(135deg, var(--spark-night) 0%, var(--spark-deep) 100%);
+        }
+
+        .voice-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-top: 60px;
+        }
+
+        .voice-column h4 {
+            color: var(--spark-electric);
+            font-size: 24px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .voice-list {
+            list-style: none;
+        }
+
+        .voice-list li {
+            padding: 15px 0;
+            border-bottom: 1px solid var(--spark-glow);
+            font-size: 18px;
+        }
+
+        .voice-list li::before {
+            content: '→';
+            color: var(--spark-electric);
+            margin-right: 15px;
+            font-weight: 700;
+        }
+
+        footer {
+            text-align: center;
+            padding: 80px 40px;
+            background: var(--spark-deep);
+            border-top: 1px solid var(--spark-glow);
+        }
+
+        .footer-logo {
+            font-family: 'Space Mono', monospace;
+            font-size: 48px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--spark-electric), var(--spark-voltage));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+        }
+
+        .footer-text {
+            color: var(--spark-silver);
+            font-size: 16px;
+        }
+
+        @media (max-width: 768px) {
+            .logo-main {
+                font-size: 80px;
+                letter-spacing: 10px;
+            }
+
+            .tagline {
+                font-size: 24px;
+                letter-spacing: 4px;
+            }
+
+            .slogan {
+                font-size: 18px;
+                letter-spacing: 2px;
+            }
+
+            h2 {
+                font-size: 42px;
+            }
+
+            .voice-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="grain"></div>
+    
+    <header>
+        <div class="hero-bg">
+            <div class="electric-circle circle-1"></div>
+            <div class="electric-circle circle-2"></div>
+            <div class="electric-circle circle-3"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="logo-main">SPARK</h1>
+            <p class="tagline">MUSEO INTERACTIVO</p>
+            <div class="slogan">Enciende Tu Curiosidad</div>
+        </div>
+    </header>
+
+    <section class="brand-essence">
+        <div class="container">
+            <h2>Esencia de Marca</h2>
+            <div class="essence-grid">
+                <div class="essence-card">
+                    <div class="essence-icon">⚡</div>
+                    <h3>Misión</h3>
+                    <p>Inspirar la próxima generación de innovadores a través de experiencias tecnológicas inmersivas que transforman la curiosidad en conocimiento activo.</p>
+                </div>
+                <div class="essence-card">
+                    <div class="essence-icon">🔮</div>
+                    <h3>Visión</h3>
+                    <p>Ser el epicentro global de experimentación tecnológica donde el futuro se vive hoy, democratizando el acceso a la innovación y el aprendizaje interactivo.</p>
+                </div>
+                <div class="essence-card">
+                    <div class="essence-icon">💫</div>
+                    <h3>Valores</h3>
+                    <p><strong>Innovación</strong> • Curiosidad • Accesibilidad • Experimentación • Colaboración • Sostenibilidad • Asombro</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="color-section">
+        <div class="container">
+            <h2>Paleta de Colores</h2>
+            <div class="color-palette">
+                <div class="color-card">
+                    <div class="color-swatch" style="background: var(--spark-electric); color: var(--spark-deep);">
+                        ELECTRIC
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Electric Cyan</div>
+                        <div class="color-code">#00F0FF</div>
+                        <div class="color-code">RGB 0, 240, 255</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: var(--spark-voltage); color: var(--spark-white);">
+                        VOLTAGE
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Voltage Magenta</div>
+                        <div class="color-code">#FF00F5</div>
+                        <div class="color-code">RGB 255, 0, 245</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: var(--spark-energy); color: var(--spark-deep);">
+                        ENERGY
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Energy Yellow</div>
+                        <div class="color-code">#FFE500</div>
+                        <div class="color-code">RGB 255, 229, 0</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: var(--spark-deep); color: var(--spark-electric);">
+                        DEEP
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Deep Space</div>
+                        <div class="color-code">#0A0E27</div>
+                        <div class="color-code">RGB 10, 14, 39</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: var(--spark-night); color: var(--spark-white);">
+                        NIGHT
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Night Sky</div>
+                        <div class="color-code">#1A1F3A</div>
+                        <div class="color-code">RGB 26, 31, 58</div>
+                    </div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: var(--spark-silver); color: var(--spark-deep);">
+                        SILVER
+                    </div>
+                    <div class="color-info">
+                        <div class="color-name">Silver Light</div>
+                        <div class="color-code">#E8EAED</div>
+                        <div class="color-code">RGB 232, 234, 237</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="typography-section">
+        <div class="container">
+            <h2>Tipografía</h2>
+            
+            <div class="font-display">
+                <h3>Fuente Principal: Space Mono</h3>
+                <div class="font-primary">SPARK</div>
+                <p style="color: var(--spark-silver); margin-top: 20px;">Uso: Logotipo, títulos principales, elementos destacados. Transmite tecnología, código y futuro.</p>
+                
+                <div class="font-weights">
+                    <div class="weight-sample">
+                        <div class="weight-label">Regular 400</div>
+                        <div class="weight-text" style="font-family: 'Space Mono', monospace; font-weight: 400;">Aa Bb Cc 123</div>
+                    </div>
+                    <div class="weight-sample">
+                        <div class="weight-label">Bold 700</div>
+                        <div class="weight-text" style="font-family: 'Space Mono', monospace; font-weight: 700;">Aa Bb Cc 123</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="font-display">
+                <h3>Fuente Secundaria: Outfit</h3>
+                <div class="font-secondary">Explorando el futuro</div>
+                <p style="color: var(--spark-silver); margin-top: 20px;">Uso: Textos de cuerpo, subtítulos, navegación. Moderna, legible y versátil.</p>
+                
+                <div class="font-weights">
+                    <div class="weight-sample">
+                        <div class="weight-label">Light 300</div>
+                        <div class="weight-text" style="font-family: 'Outfit', sans-serif; font-weight: 300;">Aa Bb Cc 123</div>
+                    </div>
+                    <div class="weight-sample">
+                        <div class="weight-label">Regular 400</div>
+                        <div class="weight-text" style="font-family: 'Outfit', sans-serif; font-weight: 400;">Aa Bb Cc 123</div>
+                    </div>
+                    <div class="weight-sample">
+                        <div class="weight-label">Semibold 600</div>
+                        <div class="weight-text" style="font-family: 'Outfit', sans-serif; font-weight: 600;">Aa Bb Cc 123</div>
+                    </div>
+                    <div class="weight-sample">
+                        <div class="weight-label">Extrabold 800</div>
+                        <div class="weight-text" style="font-family: 'Outfit', sans-serif; font-weight: 800;">Aa Bb Cc 123</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="applications">
+        <div class="container">
+            <h2>Aplicaciones Visuales</h2>
+            <div class="app-grid">
+                <div class="app-card">
+                    <div class="app-preview">SPARK</div>
+                    <div class="app-info">
+                        <h3>Logotipo Principal</h3>
+                        <p>Versión completa con gradiente eléctrico. Usar sobre fondos oscuros con suficiente espacio de respiro.</p>
+                    </div>
+                </div>
+                <div class="app-card">
+                    <div class="app-preview" style="background: var(--spark-white);">
+                        <span style="color: var(--spark-deep);">SPARK</span>
+                    </div>
+                    <div class="app-info">
+                        <h3>Versión Inversa</h3>
+                        <p>Para fondos claros. Mantener el contraste mínimo de 4.5:1 para accesibilidad.</p>
+                    </div>
+                </div>
+                <div class="app-card">
+                    <div class="app-preview" style="background: var(--spark-deep); font-size: 120px;">S</div>
+                    <div class="app-info">
+                        <h3>Monograma</h3>
+                        <p>Versión simplificada para espacios reducidos: apps, iconos, redes sociales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="voice-section">
+        <div class="container">
+            <h2>Voz y Tono de Marca</h2>
+            <div class="voice-grid">
+                <div class="voice-column">
+                    <h4>Somos:</h4>
+                    <ul class="voice-list">
+                        <li>Inspiradores y visionarios</li>
+                        <li>Accesibles y cercanos</li>
+                        <li>Curiosos e inquisitivos</li>
+                        <li>Innovadores y audaces</li>
+                        <li>Educativos sin ser pedantes</li>
+                        <li>Dinámicos y energéticos</li>
+                    </ul>
+                </div>
+                <div class="voice-column">
+                    <h4>No somos:</h4>
+                    <ul class="voice-list">
+                        <li>Intimidantes ni elitistas</li>
+                        <li>Excesivamente técnicos</li>
+                        <li>Corporativos ni rígidos</li>
+                        <li>Aburridos o predecibles</li>
+                        <li>Condescendientes</li>
+                        <li>Tradicionales o estáticos</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="margin-top: 80px;">
+                <h3>Personalidad de Marca</h3>
+                <p style="font-size: 20px; line-height: 1.8; color: var(--spark-silver); margin-top: 30px;">
+                    SPARK es como ese mentor apasionado que te hace ver la tecnología con ojos nuevos. Habla con entusiasmo contagioso sobre el futuro, pero siempre con los pies en la tierra. Es el amigo que te explica conceptos complejos mientras toman café, usando metáforas cotidianas sin perder la profundidad. 
+                </p>
+                <p style="font-size: 20px; line-height: 1.8; color: var(--spark-silver); margin-top: 20px;">
+                    Celebra tanto el "eureka" del descubrimiento como el proceso de experimentación. Su lenguaje es directo pero poético cuando describe innovación, siempre invitando a la acción y la participación activa.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">SPARK</div>
+        <p class="footer-text">Manual de Identidad de Marca • 2024</p>
+        <p class="footer-text" style="margin-top: 10px;">Enciende Tu Curiosidad</p>
+    </footer>
+</body>
+</html>
